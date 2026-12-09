@@ -3,8 +3,7 @@ var button2 = document.getElementById('btn2');
 var button3 = document.getElementById('btn3');
 var circle = document.getElementById('circle');
 var square = document.getElementById('square');
-var triangle = document.getElementById("triangle");
-
+var triangle = document.getElementById('triangle');
 
 
 button1.onclick = function() {
@@ -24,4 +23,7 @@ button3.onclick = function() {
     square.style.display = "none";
     triangle.style.display = "block";
 };
+
+
+
 

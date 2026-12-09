@@ -1,20 +1,21 @@
-.circle {
+#circle {
     width: 100px;
     height: 100px;
     background-color: pink;
     border-radius: 50%;
 }
 
-.square{
+#square{
     width:  100px;
     height: 100px;
     background-color: pink;
 }
 
-.triangle{
+#triangle{
     width: 0;
     height: 0;
     border-right: 50px solid transparent;
     border-left: 50px solid transparent;
     border-bottom: 100px solid pink;
 }
+
