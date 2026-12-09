@@ -4,7 +4,9 @@ var button3 = document.getElementById('btn3');
 var circle = document.getElementById('circle');
 var square = document.getElementById('square');
 var triangle = document.getElementById('triangle');
+var hide = document.getElementById('.hide');
 
+ 
 
 button1.onclick = function() {
     circle.style.display = "block";
