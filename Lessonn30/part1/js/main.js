@@ -1,0 +1,32 @@
+var x = 5;
+
+if(x > 2){
+    console.log("The value of x is greater than 2");
+}else{
+    console.log("The value of x is less than 2");
+}
+
+var input = document.getElementById('input_id');
+var button = document.getElementById('btn_id');
+var text = document.getElementById('text_id');
+
+var input1 = document.querySelector('#input1_id');
+var input1 = document.querySelector('#input1_id');
+var btn2 = document.querySelector('#btn2_id');
+var ans = document.querySelector('#answer');
+
+btn2.addEventListener = (click, function(){
+    ans.innerHTML = parseInt(input1.value) + parseInt(input2.value);
+});
+
+button.onclick = function(){
+    if(input.value > 10){
+        text.immerHTML = "Input value is greater than 10";
+    }
+    else if(input.value < 10){
+        text.immerHTML = "Input value is less than 10";
+    }
+    else{
+        text.immerHTML = "Input value is equal to 10";
+    }
+};
